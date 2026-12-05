@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Package-manager caches
+.npm/
+.pnpm-store/
+.pnp
+.pnp.*
+
+# Yarn releases, plugins, patches, and SDKs may be committed
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/sdks/
+!.yarn/versions/
+
+# Build output and generated caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

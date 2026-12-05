@@ -1,0 +1,30 @@
+# Build output
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+TestResults/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Local secrets and certificates
+.env
+.env.*
+secrets*.json
+*.pfx
+*.p12
+
+# IDE and tool caches
+.vscode/*
+!.vscode/extensions.json
