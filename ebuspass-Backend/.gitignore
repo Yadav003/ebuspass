@@ -9,6 +9,7 @@
 [Ll]ogs/
 artifacts/
 TestResults/
+EbusPass.Backend.Tests/
 
 # Visual Studio
 .vs/
